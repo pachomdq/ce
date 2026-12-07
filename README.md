@@ -18,6 +18,7 @@ Abajo a la izquierda hay un selector para alternar entre tres versiones:
 | Base | Verde petróleo, intensidad media | `index.html` |
 | Grafito | Gris carbón con acentos ámbar, intensidad alta | `index.html?v=grafito` |
 | Hormigón | Secciones claras alternadas, intensidad baja | `index.html?v=hormigon` |
+| Azul | Azul del fondo original del logo, rgb(35, 51, 74) | `index.html?v=azul` |
 
 El selector es para revisión: se quita al elegir la versión final.
 

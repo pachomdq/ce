@@ -253,6 +253,15 @@ html[data-theme="hormigon"] :is(#servicios,#capacitaciones,#contacto) .btn-ghost
 html[data-theme="hormigon"] :is(#servicios,#capacitaciones,#contacto) .btn-ghost:hover,html[data-theme="hormigon"] #contacto .hero-actions .btn-ghost:hover{background:#0E2B2A;color:#fff}
 html[data-theme="hormigon"] :is(#servicios,#capacitaciones,#contacto) .map{--text-2:#B4CBC7}
 html[data-theme="hormigon"] :is(#servicios,#capacitaciones,#contacto) .wave-deco{opacity:.7}
+/* Azul: fondo original del logo, rgb(35,51,74) */
+html[data-theme="azul"]{--bg-0:#1A2638;--bg-1:#23334A;--bg-2:#2C3F5B;--bg-3:#38506F;--text:#EAF0F6;--text-2:#B5C3D4;--text-3:#9AABC0;--link:#5FF2DA;--line:rgba(234,240,246,.13)}
+html[data-theme="azul"] .site-header{background:rgba(26,38,56,.92)}
+html[data-theme="azul"] .risk-list li:hover{background:#1E2C41}
+html[data-theme="azul"] .sheet::after{background:var(--bg-1)}
+html[data-theme="azul"] .map svg path[fill="#1B4744"]{fill:#38506F}
+html[data-theme="azul"] .map svg text[fill="#6F9792"]{fill:#8394AB}
+html[data-theme="azul"] .bg-photo{opacity:.18}
+html[data-theme="azul"] .hazard{opacity:.09}
 /* PRUEBA: selector de versión. Borrar al decidir. */
 .version-switch{position:fixed;left:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(6,14,14,.92);backdrop-filter:blur(8px);box-shadow:0 0 0 1px rgba(255,255,255,.14),0 12px 30px -10px rgba(0,0,0,.6);font-family:Archivo,system-ui,sans-serif}
 .version-switch span{font-size:13px;color:#9FB2AF;padding:0 8px 0 10px}
@@ -527,6 +536,7 @@ html[data-theme="hormigon"] :is(#servicios,#capacitaciones,#contacto) .wave-deco
   <button type="button" data-v="" aria-pressed="true"><i style="background:#0E2B2A"></i>Base</button>
   <button type="button" data-v="grafito" aria-pressed="false"><i style="background:#16191B"></i>Grafito</button>
   <button type="button" data-v="hormigon" aria-pressed="false"><i style="background:#EEF1EF"></i>Hormigón</button>
+  <button type="button" data-v="azul" aria-pressed="false"><i style="background:#23334A"></i>Azul</button>
 </div>
 <script>
 (function(){
